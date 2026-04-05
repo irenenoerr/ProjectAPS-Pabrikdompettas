@@ -1,10 +1,9 @@
-import javax.swing.*;
 import java.awt.*;
-import java.util.ArrayList;
-import java.awt.Desktop;
 import java.io.IOException;
 import java.net.URI;
 import java.net.URISyntaxException;
+import java.util.ArrayList;
+import javax.swing.*;
 
 
 public class AdminPage extends JFrame {
@@ -332,7 +331,7 @@ public class AdminPage extends JFrame {
 
         verifikasiBtn.addActionListener(e -> {
             try {
-                Desktop.getDesktop().browse(new URI( "https://docs.google.com/spreadsheets/d/1-y3IiTssOqopnWvTf0iP3cuc0OzXoxczfghMZWD33lY/edit?resourcekey=&gid=1864063375#gid=1864063375"
+                Desktop.getDesktop().browse(new URI( "https://docs.google.com/spreadsheets/d/1y6Gkq_Vv7c60YeFn7vHLB3oRXvBapey9pBPY1R4NSc8/edit?resourcekey=&gid=1222826073#gid=1222826073"
                 ));
             } catch (IOException | URISyntaxException ex) {
                 JOptionPane.showMessageDialog(
